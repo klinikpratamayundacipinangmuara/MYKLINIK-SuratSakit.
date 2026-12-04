@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyKlinik - Surat Sakit</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #55a8ed;
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+header {
+    height: 145px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.logo em {
+    color: #59a4e7;
+    font-weight: normal;
+}
+
+.logo b {
+    color: #9bc83b;
+}
+
+.wrap {
+    max-width: 390px;
+    margin: 36px auto 24px;
+    padding: 0 15px;
+}
+
+.paper {
+    background: white;
+    border-radius: 12px;
+    padding: 38px 36px 40px;
+    box-shadow: 0 5px 14px #2469a344;
+    text-align: center;
+}
+
+.stamp {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #5d91d1;
+    color: white;
+    font-size: 54px;
+    line-height: 90px;
+    margin: 0 auto 22px;
+}
+
+h1 {
+    font-size: 31px;
+    font-weight: normal;
+    margin: 0 0 28px;
+}
+
+.rule {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin-bottom: 28px;
+}
+
+.notice {
+    display: inline-block;
+    border: 2px solid #bd3838;
+    color: #bd3838;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 47% 53%;
+    text-align: left;
+    gap: 0 4px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.key {
+    font-weight: bold;
+    align-self: center;
+}
+
+.val {
+    overflow-wrap: anywhere;
+}
+
+/* Status berwarna hijau */
+.status {
+    color: #218838;
+    font-weight: bold;
+}
+
+.statement {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+.dates {
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 26px 0;
+}
+
+.diagnosis {
+    font-size: 18px;
+    margin: 30px 0;
+}
+
+.home {
+    display: inline-block;
+    background: #477fbd;
+    color: white;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 7px;
+    margin-top: 32px;
+    font-size: 16px;
+}
+
+footer {
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+@media(max-width:380px) {
+    .paper {
+        padding: 32px 24px;
+    }
+
+    .details {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <em>My</em><b>klinik</b>
+    </div>
+</header>
+
+<main class="wrap">
+<section class="paper">
+
+    <div class="stamp">✓</div>
+
+    <h1>SURAT SAKIT</h1>
+
+    <hr class="rule">
+
+    </div>
+
+    <div class="details">
+
+        <div class="key">KLINIK</div>
+        <div class="val">: Klinik Pratama Yunda Cipinang Muara</div>
+
+        <div class="key">NAMA</div>
+        <div class="val">: Thufailah Khansa</div>
+
+        <div class="key">TANGGAL LAHIR</div>
+        <div class="val">: 16-04-2005</div>
+
+        <div class="key">ID MR</div>
+        <div class="val">: 060889</div>
+
+        <div class="key">TANGGAL SURAT</div>
+        <div class="val">: 03-12-2026</div>
+
+        <div class="key">PENANGGUNG JAWAB</div>
+        <div class="val">: dr. Tenni Widya Sari</div>
+
+        <div class="key">STATUS</div>
+        <div class="val status">: VALID</div>
+
+    </div>
+
+    <hr class="rule" style="margin-top:28px">
+
+    <p class="statement">
+        Dalam keadaan <b>SAKIT</b> dan
+        memerlukan istirahat selama <b>2 hari</b>
+    </p>
+
+    <p class="dates">
+        Terhitung mulai tanggal : 03 December 2026
+    </p>
+
+    <p class="dates">
+        Sampai dengan tanggal : 04 December 2026
+    </p>
+
+    <p class="diagnosis">
+        Diagnosa : TIPES DAN VERTIGO
+    </p>
+
+    <hr class="rule">
+
+    <a class="home" href="./index.html">
+        Kembali ke Beranda
+    </a>
+
+    <footer>
+        © 2026 MyKlinik •
+    </footer>
+
+</section>
+</main>
+
+</body>
+</html>
