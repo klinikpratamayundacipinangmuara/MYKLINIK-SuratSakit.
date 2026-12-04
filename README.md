@@ -1,0 +1,1 @@
+# MYKLINIK-SuratSakit.
